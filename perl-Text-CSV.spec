@@ -3,10 +3,10 @@
 Summary:	Manipulate comma-separated value strings
 Name:		perl-%{modname}
 Version:	2.06
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Text-CSV
 Source0:	http://www.cpan.org/modules/by-module/Text/ISHIGAKI/%{modname}-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
